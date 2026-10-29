@@ -23,7 +23,7 @@
 
 ###
 
-<p align="left">I'm Gian Joebert B. Caparas from Minglanilla, Cebu, Philippines<br>- 🔭 I’m currently working on my Personal projects<br>- 📚 I'm currently learning Front-End Development, Cloud Computing, and Data Analytics</p>
+<p align="left">I'm Gian Joebert B. Caparas from Minglanilla, Cebu, Philippines<br>- 🔭 I’m currently working on my Personal projects<br>- 📚 I'm currently learning Full-stack Development</p>
 
 ###
 
