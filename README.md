@@ -9,5 +9,5 @@ Building clean, practical software across modern web and backend systems.
 
 ###### STACK
 
-- **Languages** — `Java` `JavaScript` `Python` `Kotlin` `C` `C++`
-- **Frameworks** — `Spring Boot` `React` `Next.js` `Django` `Tailwind CSS` `Bootstrap`
+- **Programming Languages** — `Java` `JavaScript` `Python` `Kotlin` `C` `C++`
+- **Frameworks & Libraries** — `Spring Boot` `React` `Next.js` `Django` `Tailwind CSS` `Bootstrap`
