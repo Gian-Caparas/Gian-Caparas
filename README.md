@@ -1,80 +1,29 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+### Gian Caparas
 
-###
+Web developer and IT student at **CIT-U** in Cebu, Philippines.<br>
+Building clean, practical software across modern web and backend systems.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/gian-caparas-212a3130a/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.facebook.com/gian.7.caparas" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
-  </a>
-</div>
+[giancaparas.vercel.app](https://giancaparas.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gian-caparas-212a3130a/) · [gianjoebert.caparas@cit.edu](mailto:gianjoebert.caparas@cit.edu)
 
-###
+---
 
-<h1 align="center">Hello, im Gian!</h1>
+###### SELECTED WORK
 
-###
+- **[Tudlo](https://github.com/Gian-Caparas/Tudlo)** — Learning analytics platform with role-based portals, topic-level performance heatmaps, and at-risk student detection.<br>
+  `React` `Spring Boot` `Java 21` `Tailwind CSS` `MariaDB`
 
-<h3 align="center">👩‍💻  About Me</h3>
+- **[Kuwenta](https://github.com/Gian-Caparas/Kuwenta-App)** · [Live ↗](https://kuwenta-app-nine.vercel.app) — Mobile-first bilingual credit ledger for local store owners with real-time balances, analytics, and cloud sync.<br>
+  `React` `Supabase` `PostgreSQL` `Vite`
 
-###
+- **[WildCat Hotel](https://github.com/Gian-Caparas/Hotel-Booking-Management-System)** — Desktop hotel reservation and room management system with ORM persistence.<br>
+  `Java 21` `JavaFX` `Hibernate` `MySQL`
 
-<p align="left">I'm Gian Joebert B. Caparas from Minglanilla, Cebu, Philippines<br>- 🔭 I’m currently working on my Personal projects<br>- 📚 I'm currently learning Full-stack Development</p>
+- **[CoDevs Mobile](https://github.com/Gian-Caparas/CoDevs-Mobile)** — Native Android mobile application.<br>
+  `Kotlin` `Android SDK` `Gradle`
 
-###
+###### STACK
 
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Gian-Caparas&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gian-Caparas/Gian-Caparas/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gian-Caparas/Gian-Caparas/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Gian-Caparas/Gian-Caparas/output/pacman-contribution-graph.svg">
-</picture>
-
-###
-
-<br clear="both">
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/Gian-Caparas/count.svg?"  />
-</div>
-
-###
+- **Languages** — `Java` `JavaScript` `TypeScript` `Kotlin` `Python` `SQL`
+- **Frontend** — `React` `Next.js` `Tailwind CSS` `shadcn/ui` `Vite`
+- **Backend & Data** — `Spring Boot` `Spring Security` `Hibernate` `Supabase` `PostgreSQL` `MariaDB` `MySQL`
+- **Tools** — `Git` `Maven` `Gradle` `Vercel` `Figma`
