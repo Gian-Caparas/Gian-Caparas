@@ -9,7 +9,5 @@ Building clean, practical software across modern web and backend systems.
 
 ###### STACK
 
-- **Languages** — `Java` `JavaScript` `TypeScript` `Kotlin` `Python` `SQL` `C` `C++`
-- **Frontend** — `React` `Next.js` `Tailwind CSS` `` `Vite`
-- **Backend & Data** — `Spring Boot` `Spring Security` `Hibernate` `Supabase` `PostgreSQL` `MariaDB` `MySQL`
-- **Tools** — `Git` `Maven` `Gradle` `Vercel` `Figma`
+- **Languages** — `Java` `JavaScript` `Python` `Kotlin` `C` `C++`
+- **Frameworks** — `Spring Boot` `React` `Next.js` `Django` `Tailwind CSS` `Bootstrap`
